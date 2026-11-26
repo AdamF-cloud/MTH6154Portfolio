@@ -108,6 +108,7 @@ solve for r, finding the positive root of r to get IRR = 3.35%.
 
 3.35% < 3.5%, the market rate so this is worse than a standard bank deposit.
 
+Now we will look at 2 questions from the problem set:
 
 
 
