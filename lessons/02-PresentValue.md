@@ -24,24 +24,25 @@ rbar(t) = 1/t * int(0 to t) r(s)ds = P(t) = P(0)e^rbar(t)*t
 
 Here is an example of putting this into action:
 
-An investor deposits 2000 today for 3 years into an account offering instantaneous rate r(t) = 0.03 + 0.02t.
+An investor deposits 4000 today for 4 years into an account offering instantaneous rate r(t) = 0.02 + 0.015t.
 What is the yield curve after 3 years. 
-So: p(0) = 2000, T = 3.
+So: p(0) = 4000, T = t.
 
-Rbar(3) = 1/3 int (0 to 3) (0.03 + 0.02s)ds = 1/3(0.03s + 0.01s^2 ) betewen 3 and 0, 1/3(0.09+ 0.09) = 0.06 = 6%
+Rbar(4) = 1/4 int (0 to 4) (0.02 + 0.015s)ds = 1/3(0.02s + 0.0075s^2 ) betewen 4 and 0, 1/4(0.08+ 0.12) = 0.05 = 5%
+
 find effective annual rate now:
-r_eff(3) = e^0.06 -1 = 6.18%
+r_eff(4) = e^0.05 -1 = 5.13%
 
 Reminder of inflation: Whilst nominal interest rates cause monetary growth, inflation erodes the value of your purchasing power over time.
 We can divide nominal wealth growth (1+r_eff) by price inflation (1+r_inf) to get our real interest rate, 
 
 1 + r_real = (1+ r_eff) / (1 + r_inf).
 
-Example: When an account paying a nominal rate of 5% compounded monthly, n = 12 while annual inflation is 3%, lets calculate r_eff & r_real.
+Example: When an account paying a nominal rate of 6.4% compounded semi-annually, n = 2 while annual inflation is 2.5%, lets calculate r_eff & r_real.
 
-r_eff = (1+0.05/12)^12 -1 = 0.05116.
+r_eff = (1+0.064/2)^2 -1 = 0.065024.
 
-r_real = (0.05116 - 0.03)/(1+0.03) = 0.0205.
+r_real = (0.0065024 - 0.025)/(1+0.025) = 0.0309.
 
 Due to money earning interest, £1 in the future is worth less than £1 today. We can trace the value of future cashflows, through discounting, to their value currently.
 
@@ -65,19 +66,18 @@ PV = sum(i=1 to inf) (a/(1+r)i ) = a/r
 We can write (1/(1+r) as equal to beta, a one period discount factor.
 When balancing assets and liabities, we equate them. PV(D) = PV(W) D deposits, W withdrawals
 
-Example: We withdraw 1000 a month for 30 years, but starting in 20 years we deposit an amount, alpha every month at 6% interest, compounded monthly:
-How much is alpha?
+Example: We want to pay 4 annual tuition bills, w = 9000 at the end of years 10 to 13, = t, to find this we make 10 equal annual deposits of a at the end of years 1 to 10. annual interest rate is r = 0.05
 
-First lets find our beta = (1/1+r/n) = 1/1+0.06/12 = 1/1.005
-Find the  present value of our 240 deposits:
+First lets find our beta = (1/1+r/n) = 1/1+0.05 = 1/1.05
+Find the  present value of our deposits:
 
-PV(D) = alpha*sum from k = 0 (Today) to 239, b^k = alpha * (1 - beta^240) / 1 - beta
+PV(D) = alpha*sum from k = 0 (Today) to 10, b^k = alpha * (1 - beta^-10) / 1 - beta = 7.72 * alpha
 
-PV(W) = w*(sum k = 240 to 599 b^k = wbeta^240 * (1 - beta^360) / 1 - beta.
+PV(W) = w=9000*(sum k = 10 to 13 b^k = wbeta^9 * (1 - beta^-4) / 1 - beta. = 20571.76
 
 letting PV(D) = PV(W):
 
-alpha = w*beta^240 *(1 - beta^360) / (1 - beta^240) = 1000(1.005)^-240 * (1 - 1.005^-360)/(1 - (1.005^-240) = 361 per month.
+7.72 * alpha =  20571.76 implies alpha = 2.6614 around per year
 
 Internal Rate of Return: IRR
 
@@ -92,21 +92,21 @@ r = (p_final/p)^1/t - 1
 
 f(r) = -p(0) + sum(i = 1 to n)ai(1+r)^-ti = 0
 
-Lets put this into an example, where an investor buys shares for P = £1000 at t = 0, reciving gross dividents at £10, at t = 1, recieves dividents at 20 when t = 2, but then sells his shares at t = 2 for £1050, all dividends taxed at 10%, capital gains profit of the shares taxeda t 18%. (market rate = 3.5%).
-Is this a worthy investment?
+Lets put this into an example, where an investor buys shares for P = £2500 at t = 0, recieving rental income of 200 at t =1, 300 at t=2, but then sold at t = 2 for 2750. rental income taxed at 15%, capital gains taxed at 20%. Rate we need to overcome is 7.5%
 
 First lets calculate net cash flows: 
 T = 1:
-a1 = 10, a1(1-0.1) = 9 (1-0.1 as taxed at 10%).
+a1 = 200, a1(1-0.15) = 170 (1-0.15 as taxed at 15%).
 
-T = 2: Net dividente 20(1-0.1) = 18. Taxed on (1050-1000)*0.18 = 9, meaning net sale leads us with 1041
+T = 2: Net dividends: 300*(1-0.85) = 255
+Capital gains tax: Taxed on 250*0.2 = 50, meaning net resale at 2750- 50 = 2700.
 
-a2 = 18 + 1041 = 1059.
+a2 = 255  + 2700 = 2955
 
-Lets put this into an IRR equation: 1000 = 9/1+r + 1059(1+r)^2
-solve for r, finding the positive root of r to get IRR = 3.35%.
+Lets put this into an IRR equation: 2500 = 170/1+r + 2955(1+r)^2
+solve for r, finding the positive root of r to get IRR = 12.17%.
 
-3.35% < 3.5%, the market rate so this is worse than a standard bank deposit.
+12.17 % >7.5%, the market rate so this is better than a standard bank deposit.
 
 Now we will look at 2 questions from the problem set:
 
