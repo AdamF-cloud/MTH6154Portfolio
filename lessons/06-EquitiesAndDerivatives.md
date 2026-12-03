@@ -2,10 +2,10 @@
 
 Context:
 
-As their name suggests, with fixed income securities, future cash flows are contractually pre-determined.
-This is not the case for equities and derivatives
+With fixed income securities, future cash flows are pre-determined, and fixed by a contract
+This is not the case for equities and derivatives, where valuations are able to fluctuate, certain prices are not guarranteed.
 
-Shares: Represent fractional ownership of a corporation, having $X$ total shares, if you own 1 share you own $1/X$ of companies equity. 
+Shares: Certain shares can ownership of a corporation, having $X$ total shares, if you own 1 share you own $1/X$ of companies equity. Some shares also contribute to board/voting writes. 
 Market Capitalisation: $X \times S_0$, share count multiplied by share price 
 
 Dividends: you get a percentage of profits given your share in the company, which we assume is zero for simplicity.
@@ -33,7 +33,7 @@ An agreement at $t = 0$:
 Party A: sells $N$ units of an asset at maturity $T$, at a pre-agreed price $K$ per unit.
 Party B: commits to buy $N$ units at maturity $T$ for $K$ per unit.
 
-Forwards vs Futures: Both lock in a future transaction price, but forwards are more customised negotiated directly between a bank and corporate client. Futures are more standardised contracts, often with fixed sizes and expiry dates.
+Forwards vs Futures: Both will guarantee a future transaction price, but forwards are more customised negotiated directly between a bank and corporate client. Futures are more standardised contracts, often with fixed sizes and expiry dates.
 
 A fair, no arbitrage forward price is calculated by:
 
@@ -45,7 +45,7 @@ dependent on annual or continuous compounding
 
 A bank can enter a forward contract with zero risk, selling $N$ shares at $K = F_T = \frac{S_0}{D(T)}$
 at $t = 0$:
-sign the contract, delivering $N$ shares at $T$ in exchange for $N \cdot F_T$ then borrow $N(S_0)$ shares to buy $N$ shares in spot market, and have a net cash of zero:
+sign the contract, delivering $N$ shares at $T$ in exchange for $N \cdot F_T$ then borrow $N(S_0)$ cash to buy $N$ shares in spot market, and have a net cash of zero:
 as: $N S_0 - N S_0 = 0$
 at $t = T$: deliver $N$ shares, collect payment $N(F_T)$
 repay loan: $\frac{N S_0}{D(T)}$
