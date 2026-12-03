@@ -1,6 +1,3 @@
-
-
-
 # 1. Interest rates
 
 [Back to contents](../README.md)
@@ -10,7 +7,7 @@ Context:
 
 Central Banks (Federal Reserve, ECB, BoE) set official base rates for borrowing. The base rate is primarily an overnight deposit rate. Select financial institutions are able to deposit overnight at this rate receiving set interest on funds in the bank overnight. 
 
-We use the SONIA, the Sterling Overnight Index Average for ? Before this we used to use LIBOR. 
+We use SONIA, the Sterling Overnight Index Average, as the UK's risk-free overnight interbank benchmark rate. Before this we used to use LIBOR. 
 
 Other institutions are able to borrow, and lend through these banks, creating a spread, measured in BP Basis Points.
 
@@ -31,13 +28,13 @@ Example 1
 As of 04/11/26, the Base Rate set by the BoE is 3.75.
 Bank A, paying £10 million for a 1 day deposit will earn tomorrow:
 
-$$10\text{m}\left(1 + \frac{3.75\%}{365}\right)^{\frac{365}{365}} = {?}$$
+$$10\text{m}\left(1 + \frac{3.75\%}{365}\right)^{1} = £10,001,027.40$$
 
 At $3.75\% = r$, in 2 years time he will earn, with interest compounding every 6 months:
 
-$$10\text{m}\left(1 + \frac{3.75\%}{2}\right)^{2 \times 2} = {?}$$
+$$10\text{m}\left(1 + \frac{3.75\%}{2}\right)^{2 \times 2} = £10,771,358.66$$
 
-If client drops 10m at bank A, which bank A lends out at 3.72%, A earns a risk free spread of 
+If a client deposits £10m at Bank A at 3.72%, which Bank A places at the BoE at 3.75%, A earns a risk-free spread of 
 
 $$\text{Spread} = 3.75\% - 3.72\% = 0.03\% = 3\text{ bp}$$
 
@@ -66,12 +63,12 @@ $$r_{\text{eff}}(T) = e^{\overline{r}(T)} - 1$$
 
 Example to use everything we have done.
 
-An investor desposits £2000 ($P(0) = 2000$) for $t = 3$ years, into a bond paying: $r(t) = 0.03 + 0.02t$
+An investor deposits £2000 ($P(0) = 2000$) for $t = 3$ years, into a bond paying: $r(t) = 0.03 + 0.02t$
 We want to find our average yield curve, and how much we will earn at $P(3)$
 
 $$\overline{r}(3) = \frac{1}{3} \int_0^3 (0.03 + 0.02u) \, du = \frac{1}{3} \left[ 0.03u + 0.01u^2 \right]_0^3 = \frac{1}{3} \big( 0.03(3) + 0.01(9) \big) = \frac{0.18}{3} = 0.06 \quad (6.0\%)$$
 
-$$P(3) = P(0)e^{\overline{r}(3) \times 3} = 2{,}000 e^{0.06 \times 3} = 2{,}000 e^{0.18} = {?}$$
+$$P(3) = P(0)e^{\overline{r}(3) \times 3} = 2{,}000 e^{0.06 \times 3} = 2{,}000 e^{0.18} = £2,394.43$$
 
 We could also find our effective annual rate: 
 
@@ -79,10 +76,10 @@ $$r_{\text{eff}} = e^{\overline{r}(3)} - 1 = e^{0.06} - 1 \approx 1.061837 - 1 =
 
 We can analyse inflation, through CPI or RPI to see how much the value of our money decreases over time. Whilst our investment may grow at 
 
-$1 + r_{\text{eff}}$, we also lose value through inflation at $1 + r_{\text{inf}}$. Dividing that gives us our effective growth formula $1 + r_{\text{real}} = \frac{1 + r_{\text{eff}}}{1 + r_{\text{inf}}}$, which we can minus $-1$ to show $r_{\text{real}} = \frac{r_{\text{eff}} - r_{\text{inf}}}{1 + r_{\text{inf}}}$
-Please see spreadsheet for an example on this please, and more information.
+$1 + r_{\text{eff}}$, we also lose value through inflation at $1 + r_{\text{inf}}$. Dividing that gives us our effective growth formula $1 + r_{\text{real}} = \frac{1 + r_{\text{eff}}}{1 + r_{\text{inf}}}$, from which we can subtract $1$ to show $r_{\text{real}} = \frac{r_{\text{eff}} - r_{\text{inf}}}{1 + r_{\text{inf}}}$
+See the accompanying spreadsheet for a worked inflation example.
 
-Here are some solved excercises from problem sheet 1:
+Here are some solved exercises from problem sheet 1:
 
 Q4: <img width="1048" height="707" alt="image" src="https://github.com/user-attachments/assets/9ef1c5d0-cea0-4285-b399-c9d2c78d0214" />
 
@@ -145,29 +142,19 @@ Question 6: <img width="1027" height="213" alt="image" src="https://github.com/u
 
 using $r_{\text{eff}} = \left(1 + \frac{r}{n}\right)^n - 1$
 
-A: $r = 0.234$, $m = 365$
+A: $r = 0.234$, $n = 365$
 
-$$r_{\text{eff}, A} = \left(1 + \frac{0.234}{365}\right)^{365} - 1 = 1.2636 - 1 = 0.2636 = 26.36\%$$
+$$r_{\text{eff}, A} = \left(1 + \frac{0.234}{365}\right)^{365} - 1 = 1.2635 - 1 = 0.2635 = 26.35\%$$
 
-B: $r = 0.235$, $m = 12$
+B: $r = 0.235$, $n = 12$
 
-$$r_{\text{eff}, B} = \left(1 + \frac{0.235}{12}\right)^{12} - 1 = 1.2621 - 1 = 0.2621 = 26.21\%$$
+$$r_{\text{eff}, B} = \left(1 + \frac{0.235}{12}\right)^{12} - 1 = 1.2620 - 1 = 0.2620 = 26.20\%$$
 
-C: $r = 0.242$, $m = 1$
+C: $r = 0.242$, $n = 1$
 
 $$r_{\text{eff}, C} = (1 + 0.242)^1 - 1 = 24.2\%$$
 
 Effective, $C < B < A$ for borrowing, as $C$ is the lowest.
-
-
-
-
-
-
-
-
-Question, then your solution.
-
 ## Spreadsheet
 
 [01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
