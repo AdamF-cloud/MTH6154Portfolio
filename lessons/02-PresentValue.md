@@ -56,24 +56,24 @@ Due to money earning interest, £1 in the future is worth less than £1 today. W
 
 We are going to let our function, $D(T)$ be the value of 1 unit of currency payable, at time $T$.
 
-$D(T)$ our discount factor, can be a variety, dependent on if we are using annual rate, effective rate, ect..
+$D(T)$ our discount factor, can be a variety, dependent on if we are using annual rate, effective rate, etc.
 
 $D(T)$ can be: 
-* $(1+r)^{-T}$
-* $(1+r_{\text{eff}})^{-T}$
-* $e^{-rT}$
+- $(1+r)^{-T}$
+- $(1+r_{\text{eff}})^{-T}$
+- $e^{-rT}$
 
 The present value of a cash flow, with payments $a_1, \dots, a_n$, times $t_1, \dots, t_n$,
 can be represented as each cash flow discounted,
 
 $$\text{PV} = \sum_{i=1}^n a_i D(t_i)$$
 
-A perpituity is a stream of payments forever, paying $\alpha$ each year has present value:
+A perpetuity is a stream of payments forever, paying $\alpha$ each year has present value:
 
 $$\text{PV} = \sum_{i=1}^{\infty} \frac{\alpha}{(1+r)^i} = \frac{\alpha}{r}$$
 
 We can write $\frac{1}{1+r}$ as equal to $\beta$, a one period discount factor.
-When balancing assets and liabities, we equate them. $\text{PV}(D) = \text{PV}(W)$ ($D$ deposits, $W$ withdrawals)
+When balancing assets and liabilities, we equate them. $\text{PV}(D) = \text{PV}(W)$ ($D$ deposits, $W$ withdrawals)
 
 Example: We want to pay 4 annual tuition bills, $w = 9000$ at the end of years 10 to 13, $= t$, to find this we make 10 equal annual deposits of $\alpha$ at the end of years 1 to 10. annual interest rate is $r = 0.05$
 
@@ -82,17 +82,17 @@ Find the present value of our deposits:
 
 $$\text{PV}(D) = \alpha \sum_{k=1}^{10} \beta^k = \alpha \cdot \frac{\beta(1 - \beta^{10})}{1 - \beta} = 7.72\alpha$$
 
-$$\text{PV}(W) = w \sum_{k=10}^{13} \beta^k = \frac{w\beta^{10}(1 - \beta^4)}{1 - \beta} = 20571.97$$
+$$\text{PV}(W) = w \sum_{k=10}^{13} \beta^k = \frac{w\beta^{10}(1 - \beta^4)}{1 - \beta} = 20571.75$$
 
 letting $\text{PV}(D) = \text{PV}(W)$:
 
-$$7.72\alpha = 20571.97 \implies \alpha \approx 2664.14 \text{ per year}$$
+$$7.72\alpha = 20571.75 \implies \alpha \approx 2664.14 \text{ per year}$$
 
 Internal Rate of Return: IRR
 
-A percentage can tell us the return on an investment, but does ignore the length of an invesment.
+A percentage can tell us the return on an investment, but does ignore the length of an investment.
 
-We can calculate IRR, a hypothetical rate that makes the present value of inflows equal to the inital outlay.
+We can calculate IRR, a hypothetical rate that makes the present value of inflows equal to the initial outlay.
 
 First we calculate Total Rate of Return, TRR: 
 
@@ -104,7 +104,7 @@ $$r = \left(\frac{P_{\text{final}}}{P}\right)^{\frac{1}{t}} - 1$$
 
 $$f(r) = -P(0) + \sum_{i=1}^n a_i(1+r)^{-t_i} = 0$$
 
-Lets put this into an example, where an investor buys shares for $P = £2500$ at $t = 0$, recieving rental income of 200 at $t = 1$, 300 at $t = 2$, but then sold at $t = 2$ for 2750. rental income taxed at 15%, capital gains taxed at 20%. Rate we need to overcome is 7.5%
+Lets put this into an example, where an investor buys shares for $P = £2500$ at $t = 0$, receiving dividends of 200 at $t = 1$, 300 at $t = 2$, but then sold at $t = 2$ for 2750. Dividends taxed at 15%, capital gains taxed at 20%. Rate we need to overcome is 7.5%
 
 First lets calculate net cash flows: 
 $T = 1$:
@@ -156,9 +156,9 @@ $$(1+r_{\text{eff}})^{-9} \cdot \frac{\alpha}{r_{\text{eff}}} = \frac{62500}{(1.
 Question 5
 <img width="1307" height="197" alt="image" src="https://github.com/user-attachments/assets/35c81906-c931-4ac4-9fb4-d7fa91d66eaf" />
 
-Value of a perpituity when rates are non-positive:
+Value of a perpetuity when rates are non-positive:
 
-non-positive rates showing a perpituity with a postiive amount shows that the present value is infinite.
+non-positive rates showing a perpetuity with a positive amount shows that the present value is infinite.
 Lets show this using maths:
 
 $$\text{PV} = \sum_{i=0}^{\infty} \frac{\alpha}{(1+r)^i} = \alpha \sum_{i=0}^{\infty} \beta^i$$
@@ -178,7 +178,7 @@ Ie let $r = -0.1$, $\beta = \frac{1}{0.9} > 1$
 summing any number infinitely many times diverges to infinity.
 
 if $r \le -1$, then $\beta$ is undefined at $r = -1$, as $\frac{1}{1-1} = \frac{1}{0}$ undefined.
-when $r < -1$:
+when $-2 \le r < -1$:
 
 $\beta$ will be a negative value, and when summing negative values, they will oscillate between positive and negative increasing, so no limit exists.
 Very Very extreme cases though.
