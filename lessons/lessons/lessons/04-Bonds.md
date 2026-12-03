@@ -13,7 +13,7 @@ Every standard bond contract has a few parameters, including:
 
 Lets do an Example:
 
-4 year bond, Face value of 500, semi-annual coupon rate of 4.4% annually. We also have a redemption rate of 10%.
+4 year bond, Face value of 500, semi-annual coupon rate of 4.4% annually. We also have a redemption rate of 104%.
 
 Semi-annual payments mean $m = 2$, with 8 coupon payments 
 
@@ -24,7 +24,7 @@ So:
 $$\frac{0.044}{2} \times 500 = £11 \text{ for each coupon payment}$$
 
 After 4 years what is the payment:
-$RF$, $F(1+R) = 1.04 \times 500 = 520$
+$RF = 1.04 \times 500 = 520$
 
 What does our cashflow look like for the buyer?
 
@@ -34,7 +34,7 @@ at $t = 4$, $11 + 520 = 531$
 
 Idea of Zero Coupon Bonds:
 
-Imagine a bond where you get no coupons (immediate interest) and just recieve the face value at $T$.
+Imagine a bond where you get no coupons (immediate interest) and just receive the face value at $T$.
 $C = 0$.
 
 Yield of a Bond: We can write it as its annualised return, as a %.
@@ -54,7 +54,7 @@ A no-arbitrage price of a zero, paying $F$ at time $T$, has a price:
 
 $$V_t = D(T)F$$
 
-meaning, for a unit zero coupon bond ($F = 1$), its fair price is identitcal to its discoutn factor, so $V_t = D(T)$
+meaning, for a unit zero coupon bond ($F = 1$), its fair price is identical to its discount factor, so $V_t = D(T)$
 
 Lets do an example:
 
@@ -92,25 +92,25 @@ taking the positive root of $\beta = 0.943$, so $r = 6.04\%$
 
 $6.04\% > 5.5\%$ implies good investment
 
-Interest rates can depend on the maturity of the loan, due to supply and demand horizons. This structure is called the term structure of interest rates. To compare different rates and maturities, we can convert $r_t$ (annualised simple nominal rates) into spot rates, $s_t$.
+Interest rates can depend on the maturity of the loan, due to supply and demand horizons. This structure is called the term structure of interest rates. To compare different rates and maturities, we can convert $r_T$ (annualised simple nominal rates) into spot rates, $s_T$.
 
 Formulae:
 
-$$(1 + s_t)^T = 1 + r_t T \implies s_t = (1 + r_t T)^{1/T} - 1$$
+$$(1 + s_T)^T = 1 + r_T T \implies s_T = (1 + r_T T)^{1/T} - 1$$
 
 We can write a discount factor in terms of spot rates
 
-$$D(T) = (1 + r_t T)^{-1} = \frac{1}{(1 + s_t)^T}$$
+$$D(T) = (1 + r_T T)^{-1} = \frac{1}{(1 + s_T)^T}$$
 
-There are also instantaneous spot rates, $s'_t$
+There are also instantaneous spot rates, $s'_T$
 
-$$e^{s'_t T} = 1 + r_t T \implies s'_t = -\frac{1}{T} \ln(V_t)$$
+$$e^{s'_T T} = 1 + r_T T \implies s'_T = -\frac{1}{T} \ln(V_T)$$
 
-reminder: $V_t$ is the discount factor at maturity $T$.
+reminder: $V_T$ is the discount factor at maturity $T$.
 
 Forward rate agreements:
 
-A FRA, from future $n_1$ to $n_2$, a binding contrat that at $t = 0$, the effective interest rate for a deposit or loan is fixed starting and ending at $(n_1, n_2)$.
+A FRA, from future $n_1$ to $n_2$, a binding contract that at $t = 0$, the effective interest rate for a deposit or loan is fixed starting and ending at $(n_1, n_2)$.
 the fair forward rate does not guess the future interest rate, but locks it in. The fair forward rate is not a forecast either.
 
 forward rate: $f_{n_1, n_2}$
@@ -129,7 +129,7 @@ Doing an Example:
 
 A 1 year spot rate is 3.5%, 4 year spot rate, $s_4$ is 4.4 and 2 years from 4 to 6 is $f_{4,6}$ is 5.1%.
 
-Find the Fair 3 year spot rate from y1 to y4:
+Find the fair 3 year forward rate from y1 to y4:
 
 $$(1 + f_{1,4})^{4-1} = \frac{(1 + s_4)^4}{(1 + s_1)^1} = \frac{(1.044)^4}{1.035} = 1.14$$
 
@@ -153,7 +153,7 @@ $$(1 + s_{t_2})^{t_2} = (1 + s_{t_1})^{t_1}(1 + f_{t_1, t_2})^{t_2 - t_1}$$
 A: Find spot rates: 
 $t = 1$: $L_1 = 0.035$: $s_1 = (1 + 0.035)^1 - 1 = 3.5\%$
 $t = 2$: $L_2 = 0.04$: $s_2 = (1.08)^{1/2} - 1 = 3.9\%$
-$t = 3$: $L_3 = 0.047$: $s_3 = (1.141)^{1/3} - 1 = 4.9\%$
+$t = 3$: $L_3 = 0.047$: $s_3 = (1.141)^{1/3} - 1 = 4.50\%$
 
 Find forward rate $f_{3,4}$. Use a trick after re-arranging forward price formula:
 
@@ -180,7 +180,7 @@ $$\text{PV} = \frac{100}{1.141} + \frac{100}{1.199} = 171.03$$
 Question 9:
 <img width="1516" height="507" alt="image" src="https://github.com/user-attachments/assets/a43ef489-9d4e-4bf5-98be-49e130e91558" />
 
-An Arbitrage oppourtunity is a trading strategy which is guaranteed to generate a positive profit with no risk.
+An Arbitrage opportunity is a trading strategy which is guaranteed to generate a positive profit with no risk.
 in mathematical terms, this means: zero cost today, $V(0) = 0$,
 in all states, $V(T) \ge 0$, 
 And state: $V(T) > 0$
