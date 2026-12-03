@@ -4,23 +4,23 @@
 
 We went over forward rates last week but here is a small reminder:
 
-A FWA eliminates the uncertainty of a future change in rates by locking in a fixed rate, $f_{t_1, t_2}$ today for the future window, between time 1 and 2.
+An FRA eliminates the uncertainty of a future change in rates by locking in a fixed rate, $f_{t_1, t_2}$ today for the future window, between time 1 and 2.
 
 Spot rate: 
 
-$$D(T) = \frac{1}{(1 + s_t)^T}$$
+$$D(T) = \frac{1}{(1 + s_T)^T}$$
 
 No arbitrage forward rate: 
 
-$$(1 + f_{t_1, t_2})^{t_2 - t_1} = \frac{D(t_1)}{D(t_2)} = \frac{(1 + s_2)^{t_2}}{(1 + s_1)^{t_1}}$$
+$$(1 + f_{t_1, t_2})^{t_2 - t_1} = \frac{D(t_1)}{D(t_2)} = \frac{(1 + s_{t_2})^{t_2}}{(1 + s_{t_1})^{t_1}}$$
 
-Not all contracts can be locked in via FWA, instead we can model future rates as random variables. 
+Not all contracts can be locked in via an FRA, instead we can model future rates as random variables. 
 
 We have Random Variable $R(t, t + \Delta T) \sim N(\mu, \sigma^2)$
 $E(R)$ represents the expected future interest rate, whilst $\sigma = \text{sd}(R)$ can measure volatility.
 
 Contrary, $R$ existing below zero like on normal distribution, is plausible which other models such as gamma do not allow. 
-Normal rates can also be decomposed into deterministic shocks, $R(t, t + \Delta T) = \mu + \sigma Z$, $Z$ a standard normal random variable
+Normal rates can also be decomposed into a deterministic mean and a random shock, $R(t, t + \Delta T) = \mu + \sigma Z$, $Z$ a standard normal random variable
 This means that if we were to deposit $P$ at future time $t$ for lengh, $\Delta T$, we recieve:
 
 $$P(t + \Delta T) = P e^{R(t, t+\Delta T)\Delta T} = P e^{(\mu + \sigma Z)\Delta T}$$
@@ -174,7 +174,6 @@ Letting $R$ be a continuously compounded rate:
 $R \sim N(0.03, 0.01^2)$
 
 $$V_1 \sim \text{Lognormal}(\ln(1000) + 0.03, 0.01^2)$$
-
 $$E(V_1) = 1000 e^{0.03 + \frac{1}{2}(0.01)^2}$$
 
 $$E(V_1) = 1000e^{0.03005} = 1030.51$$
