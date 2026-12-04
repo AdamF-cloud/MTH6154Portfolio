@@ -19,6 +19,4 @@ module MTH6154 Financial Mathematics I.
 | 11 | Black–Scholes | [notes](Lessons/011-BlackScholesModel.md) | |
 
 ## AI use
-
-Write here what, if anything, you used AI tools for (e.g. "asked Copilot why
-my `NORM.S.DIST` formula gave an error"). Write "None" otherwise.
+AI usage declaration: Generative AI was used to assist with formatting Latex and text formatting, proofreading review for verification, and assist with debugging excel formulae errors.
