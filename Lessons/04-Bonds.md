@@ -194,7 +194,7 @@ $$X_A(t) = X_B(t) \text{ for all } t > 0 \implies V_A(0) = V_B(0)$$
 What are the conditions required for the no-arbitrage assumption to hold:
 relies on the idea that if there is an occurrence of mispricing, someone will immediately buy the under priced asset, and sell the over-priced asset, until supply and demand push back into alignment. Some other assumptions can include: No transaction costs, Unrestricted short selling, and equal borrowing and lending rates. These 3 assumptions often dont hold in real time financial markets.
 
-
+In Excel I priced Zero Coupon Bonds, using spot yield curves; features of a bond & using discounting. Also used Goal Seek to solve Yield to Maturity.
 
 
 
