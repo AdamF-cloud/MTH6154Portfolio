@@ -156,12 +156,8 @@ $$r_{\text{eff}, C} = (1 + 0.242)^1 - 1 = 24.2\%$$
 
 Effective, $C < B < A$ for borrowing, as $C$ is the lowest.
 
-Here is my Excel File with: XXXX DESCRIPTION:
-git add (/01-InterestRates.xlsx):
-git commit -m "Add Week 1 spreadsheet"
-git push
-[test2]
-
+Through the main page you can view my Excel file, with we went over modelling:
+Interest rates & compound simple interest, discrete compounding. We then branched into continuous compounding, converting between normal to effective annual rates.
 
 [01-InterestRates.xlsx](/01-InterestRates.xlsx): what it
 does, which cells to change and what to look at.
