@@ -237,6 +237,8 @@ So, a put option plus a share, worth: $\max(K - S_T, 0) + S_T = \max(K, S_T)$. C
 A call option + A deposit of $Ke^{-rT}$, worth $\max(S_T - K, 0) + K = \max(S_T, K)$ at $T$, let RHS be portfolio B.
 So $\text{Portfolio A} = \text{Portfolio B}$, $\text{LHS} = \text{RHS}$, and law of one price forces their price at $t = 0$ to be equal.
 
+In our excel model, we looked at price trajectories over a 1 year period incorporating randomness, analysed potential no arbitrage forward rates, discounting present values, and probabilities for Calls & Puts.
+
 
 
 
