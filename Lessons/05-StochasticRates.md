@@ -174,6 +174,8 @@ Letting $R$ be a continuously compounded rate:
 $R \sim N(0.03, 0.01^2)$
 
 $$V_1 \sim \text{Lognormal}(\ln(1000) + 0.03, 0.01^2)$$
+
+In the Excel Model, I ran a 500 trial Monte Carlo Simulation of annual compounding under normally-distributed interest. I Summarised the wealth dispersion, and plotted a percentile frequency histogram. Find it through the main page.
 $$E(V_1) = 1000 e^{0.03 + \frac{1}{2}(0.01)^2}$$
 
 $$E(V_1) = 1000e^{0.03005} = 1030.51$$
