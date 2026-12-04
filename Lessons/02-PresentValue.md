@@ -183,7 +183,7 @@ when $-2 \le r < -1$:
 $\beta$ will be a negative value, and when summing negative values, they will oscillate between positive and negative increasing, so no limit exists.
 Very Very extreme cases though.
 
-
+In our Excel model for week 2, we looked at evaluating multi-period cash flows whilst also factoring in discounting, to find NPV, calculating next IRR and finding out financial instrument valuations varying across differing yield environments.
 
 
 
