@@ -243,7 +243,7 @@ $$\text{NPV}_+''(0.1) = \left(\frac{1}{1.1}\right)^2 \big((4)(5)(20101.69) + 7(8
 
 $\text{NPV}_+'' < \text{NPV}_-''$, $C_A < C_L$, strictly lower convexity meaning Redington immunisation is not achieved.
 
-
+In our Excel Model, which you can find on the main page analysis duration, convexity, to find out whether cash flows are Redington Immune. Also built an asset portfolio that matches present value & future liabilities.
 
 
 
