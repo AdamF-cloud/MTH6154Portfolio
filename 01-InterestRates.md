@@ -157,11 +157,11 @@ $$r_{\text{eff}, C} = (1 + 0.242)^1 - 1 = 24.2\%$$
 Effective, $C < B < A$ for borrowing, as $C$ is the lowest.
 
 Here is my Excel File with: XXXX DESCRIPTION:
-git add 01-InterestRates.xlsx
+git add (/01-InterestRates.xlsx):
 git commit -m "Add Week 1 spreadsheet"
 git push
 [test2]
 
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
+[01-InterestRates.xlsx](/01-InterestRates.xlsx): what it
 does, which cells to change and what to look at.
