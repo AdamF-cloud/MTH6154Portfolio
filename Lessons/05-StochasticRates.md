@@ -27,7 +27,9 @@ $$P(t + \Delta T) = P e^{R(t, t+\Delta T)\Delta T} = P e^{(\mu + \sigma Z)\Delta
 
 To find the probability terminal wealth exceeds a target, $K$:
 
-$$1 - \Phi(z^*), \quad z^* = \frac{\frac{1}{\Delta T}\ln(K/P) - \mu}{\sigma}$$
+```math
+1 - \Phi(z^{\ast}), \quad z^{\ast} = \frac{\frac{1}{\Delta T}\ln(K/P) - \mu}{\sigma}
+```
 
 Lets do an example: Treasurer plans to place 250000 in 9 months into 3 month ($\Delta T = 0.25$) deposit.
 3 month rate is: $R(0.75, 1.0) \sim N(0.044, 0.016^2)$
