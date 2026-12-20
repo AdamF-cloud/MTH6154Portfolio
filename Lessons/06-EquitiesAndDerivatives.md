@@ -203,7 +203,7 @@ So:
 $$\text{Payoff}(S_T) = \begin{cases} 200 - 2S_T & \text{if } S_T < 100 \\ 0 & \text{if } S_T \ge 100 \end{cases}$$
 
 <img width="1387" height="677" alt="image" src="https://github.com/user-attachments/assets/ff668a79-b094-4cfb-b89a-ba17cc2c96d5" />
-Features: Vertical intercept $(0,200)$, slope $-2$ until kink $(100,0)$ then zero, for all $S_T \ge 100$
+Features: Vertical intercept (0,200), slope -2 until kink (100,0) then zero, for all S_T <= 100.
 
 C:
 $N = 2$, $K = 80$
@@ -211,7 +211,7 @@ $N = 2$, $K = 80$
 $$\text{Payoff}(S_T) = 160 - 2S_T$$
 
 <img width="1397" height="665" alt="image" src="https://github.com/user-attachments/assets/a0cfc27f-0340-4c04-afdb-4ddc8a4ed27a" />
-Features: Slope $-2$, vertical intercept $(0,160)$, horizontal intercept $(80,0)$, continuous below zero at $S_T > 80$ unlike hockey stick functions.
+Features: Slope -2, vertical intercept (0,160), horizontal intercept (80,0), continuous below zero at S_T > 80 unlike hockey stick functions.
 
 Question 3:
 <img width="1268" height="187" alt="image" src="https://github.com/user-attachments/assets/0036d2a7-9bff-49a4-821c-a1352bf0d122" />
