@@ -161,12 +161,12 @@ Now, lets look at 2 solved exercise examples:
 
 Question 3: 
 $r_0 = 0.07$, $D(t) = \frac{1}{e^{r_0 t}} = e^{-0.07t}$
-$\text{NPV}_-$: $20\text{m}$, $t=10$. $40\text{m}$, $t=15$.
-$\text{NPV}_+$: $Q\text{m}$, $t=0$. $P\text{m}$, $t=25$.
+$`\text{NPV}_{-}`$: $20\text{m}$, $t=10$. $40\text{m}$, $t=15$.
+$`\text{NPV}_{+}`$: $Q\text{m}$, $t=0$. $P\text{m}$, $t=25$.
 
 A: Finding $P, Q$ for first order immunisation:
 duration $\tau = \frac{-\text{NPV}'(r)}{\text{NPV}(r)}$
-$\tau_+ = \tau_-$, $\text{NPV}_+(0.07) = \text{NPV}_-(0.07)$
+$`\tau_{+} = \tau_{-}`$, $`\text{NPV}_{+}(0.07) = \text{NPV}_{-}(0.07)`$
 
 $$\text{NPV}_-(0.07) = 20e^{-0.07(10)} + 40e^{-0.07(15)} = 20e^{-0.7} + 40e^{-1.05}$$
 
@@ -177,7 +177,7 @@ $$10(20)e^{-0.7} + 15(40)e^{-1.05} = 200e^{-0.7} + 600e^{-1.05}$$
 
 $309.3$, $\tau_- = \frac{309.3}{23.929} \approx 12.92$ years.
 
-For $\text{NPV}_+$, $\tau_+$,
+For $`\text{NPV}_{+}`$, $`\tau_{+}`$,
 time $t=0$, present value $Qe^{-0.07(0)} = Q$
 
 $$\text{NPV}_+(0.07) = Q + Pe^{-0.07(25)} \quad \text{EQ(1)}$$
@@ -194,8 +194,8 @@ Solve simultaneously: $P = 71.19$ (million), $Q = 11.56$ (million)
 
 B: Calculate convexity:
 $C = \frac{V''(r)}{V(r)}$:
-$C_A \ge C_L$ implies: $\text{NPV}_+''(r_0) \ge \text{NPV}_-''(r_0)$
-Find $V_-''(r)$:
+$C_A \ge C_L$ implies: $`\text{NPV}_{+}''(r_0) \ge \text{NPV}_{-}''(r_0)`$
+Find $`V_{-}''(r)`$:
 
 $$V_-''(0.07) = 10^2(20)e^{-0.7} + 15^2(40)e^{-1.05} = 4142.61$$
 
@@ -224,8 +224,8 @@ $\text{NPV}_-$ : $20000$ at $t = 3.5$, $18000$ at $t = 6$
 
 $\text{NPV}_+$ : $P_4$ ZCB, PV $V_4 = P_4(1.1)^{-4}$, $P_7$ ZCB $V_7 = P_7(1.1)^{-7}$
 
-Now: PV of $\text{NPV}_-(0.1) = 20000(1.1)^{-3.5} + 18000(1.1)^{-6} = 24487.54$
-$\text{NPV}_-'(0.1) = -3.5(20000)(1.1)^{-4.5} - 6(18000)(1.1)^{-7} = -101007.02$
+Now: PV of $`\text{NPV}_{-}(0.1) = 20000(1.1)^{-3.5} + 18000(1.1)^{-6} = 24487.54`$
+$`\text{NPV}_{-}'(0.1) = -3.5(20000)(1.1)^{-4.5} - 6(18000)(1.1)^{-7} = -101007.02`$
 
 $$\text{NPV}_+ = V_4 + V_7 = 24487.54 \quad \text{EQ(1)}$$
 
@@ -241,7 +241,7 @@ $$\text{NPV}_-''(0.1) = \left(\frac{1}{1.1}\right)^2 \big(3.5(4.5)(14327.08) + 6
 
 $$\text{NPV}_+''(0.1) = \left(\frac{1}{1.1}\right)^2 \big((4)(5)(20101.69) + 7(8)(4385.85)\big) = 535240$$
 
-$\text{NPV}_+'' < \text{NPV}_-''$, $C_A < C_L$, strictly lower convexity meaning Redington immunisation is not achieved.
+$C_A < C_L$, strictly lower convexity meaning Redington immunisation is not achieved.
 
 In our Excel Model, which you can find on the main page analysis duration, convexity, to find out whether cash flows are Redington Immune. Also built an asset portfolio that matches present value & future liabilities.
 
